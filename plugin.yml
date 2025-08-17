@@ -1,0 +1,12 @@
+name: SimpleTeleport
+main: SimpleTeleport\Main
+description: A PocketMine-MP plugin for teleporting players to predefined warps.
+author: Baursh
+version: 1.0.0
+api: 5.0.0
+
+permissions:
+  warp.command:
+    default: true
+  warp.manage:
+    default: op

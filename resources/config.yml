@@ -1,0 +1,12 @@
+# SimpleTeleport Configuration file
+
+warps: []
+# Example:
+#  spawn:
+#    world: world
+#    x: 0
+#    y: 64
+#    z: 0
+sound_enabled: true # Warp sound setting
+warp_sound: "note.pling" # Warp teleportation sound
+default_language: en # Language setting, more information at languages/en.yml

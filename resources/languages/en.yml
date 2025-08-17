@@ -1,0 +1,8 @@
+warp_menu_title: "Warp Menu"
+warp_menu_content: "Select an option:"
+teleport_success: "Teleported to {warp}"
+warp_added: "Warp {warp} added."
+warp_removed: "Warp {warp} removed."
+warp_not_found: "Warp not found"
+available_warps: "Available warps: {warps}"
+warp_management_button: "§cWarp Management"
